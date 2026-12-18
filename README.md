@@ -23,7 +23,7 @@ I'm interested in **Data Analytics, Financial Analysis, Business Intelligence, a
 - **Business Analysis:** Identify process inefficiencies and recommend improvements.
 - **Data Management:** Query, organize, and retrieve structured data using SQL.
 
- ## TECHNICAL SKILLS
+## TECHNICAL SKILLS
 
 | **Category** | **Tools & Skills** |
 |---|---|

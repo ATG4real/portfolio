@@ -1,5 +1,5 @@
 # portfolio
-## 👋 ABOUT ME
+## ABOUT ME
 
 I'm **Ayotomide Ezekiel Gbadamosi**, a Data Analyst with a First Class degree in Business Administration from Bowen University.
 
@@ -7,7 +7,7 @@ I use **Excel, Power BI, SQL, and Professional Dashboard Building** to analyze d
 
 I'm interested in **Data Analytics, Financial Analysis, Business Intelligence, and Business Process Improvement**.
 
-## 🏆 PROFESSIONAL ACHIEVEMENTS
+## PROFESSIONAL ACHIEVEMENTS
 
 - **First Class Graduate:** B.Sc. Business Administration, Bowen University, CGPA 4.68/5.00.
 - **Corporate Experience:** Financial operations and reporting experience at Vitafoam Nigeria Plc.
@@ -15,7 +15,7 @@ I'm interested in **Data Analytics, Financial Analysis, Business Intelligence, a
 - **Process Improvement:** Co-created the Digital by Default initiative at Vitafoam Nigeria Plc.
 - **Professional Development:** Certified in Data Analytics, AI & Automation, and Advanced Microsoft Office.
 
-## 💼 WHAT I DO
+## WHAT I DO
 
 - **Data Analysis:** Analyze business data to identify trends and generate insights.
 - **Financial Analysis:** Support financial reporting, reconciliation, and performance monitoring.
@@ -23,7 +23,7 @@ I'm interested in **Data Analytics, Financial Analysis, Business Intelligence, a
 - **Business Analysis:** Identify process inefficiencies and recommend improvements.
 - **Data Management:** Query, organize, and retrieve structured data using SQL.
 
- ## 🛠️ TECHNICAL SKILLS
+ ## TECHNICAL SKILLS
 
 | **Category** | **Tools & Skills** |
 |---|---|
@@ -35,7 +35,7 @@ I'm interested in **Data Analytics, Financial Analysis, Business Intelligence, a
 | Automation | Zapier, Make, n8n |
 | Productivity | Microsoft 365 |
 
-## 🧠 SOFT SKILLS
+## SOFT SKILLS
 
 - Analytical Thinking
 - Problem Solving

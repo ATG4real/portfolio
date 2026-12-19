@@ -512,31 +512,28 @@ Nearly three quarters of orders are delivered, and the customer base is concentr
 - **Reduce Order Cancellations:** Investigate the reasons behind the 19 cancelled orders and identify opportunities to improve order completion.
 - **Monitor Customer Purchasing Behaviour:** Track both order frequency and total customer spending to understand customer value more accurately.
 
+
 ---
 
-📬 LET'S CONNECT
+## 📬 LET'S CONNECT
 
-I'm open to opportunities where I can apply my skills in Data Analytics, Financial Analysis, Business Intelligence, and Business Process Improvement.
+I'm open to opportunities where I can apply my skills in **Data Analytics, Financial Analysis, Business Intelligence, and Business Process Improvement**.
 
 I'm interested in connecting with professionals, recruiters, and organizations working with data, finance, technology, and business operations.
 
-Email: ayotomidegbadamosi@gmail.com
-
-Phone: +234 811 584 8109
-
-Location: Lagos, Nigeria
-
-LinkedIn: Connect with me on LinkedIn
-
-GitHub: Explore my GitHub repositories
+- **Email:** [ayotomidegbadamosi@gmail.com](mailto:ayotomidegbadamosi@gmail.com)
+- **Phone:** +234 811 584 8109
+- **Location:** Lagos, Nigeria
+- **LinkedIn:** [Connect with me on LinkedIn](https://www.linkedin.com/in/ayotomide-gbadamosi-atg-877864246/)
 
 ---
 
-AREAS OF INTEREST
+### **AREAS OF INTEREST**
 
-Data Analytics Financial Analytics Business Intelligence Business Analysis Power BI Microsoft Excel SQL ERP Systems Business Process Improvement.
+`Data Analytics` `Financial Analytics` `Business Intelligence` `Business Analysis` `Power BI` `Microsoft Excel` `SQL` `ERP Systems` `Business Process Improvement`
 
 ---
 
 **Thank you for visiting my portfolio!**
 
+*Ayotomide Ezekiel Gbadamosi | Data Analyst*

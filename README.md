@@ -51,7 +51,7 @@ I'm interested in **Data Analytics, Financial Analysis, Business Intelligence, a
 
 ## Case Study 1 - Retail Sales Analysis Dashboard: Revenue, Profit and Product Performance Intelligence
 
-![image](Liz - Supply Chain & Logistics Performance Analysis.JPG)
+![image](PowerBI.JPG)
 
 ## Retail Sales Analysis Dashboard
 

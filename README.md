@@ -49,13 +49,13 @@ I'm interested in **Data Analytics, Financial Analysis, Business Intelligence, a
 
 ## MY PROJECTS
 
-## Case Study 1 - Retail Sales Analysis Dashboard: Revenue, Profit and Product Performance Intelligence
+Case Study 1 - Retail and Product Performance Intelligence Analysis
 
 ![image](PowerBI.JPG)
 
 ## Retail Sales Analysis Dashboard
 
-# #Tech Stack: Power BI, Power Query, DAX, Data Modelling, Dashboard Design.
+## Tech Stack: Power BI, Power Query, DAX, Data Modelling, Dashboard Design.
 
 Before building the dashboard, I cleaned the raw sales file: removed 60 duplicate rows, converted text values such as "$12.50" into numbers, unified three different date formats, and handled missing values, leaving 2,985 analysis-ready rows. The data was then loaded into Power BI, where DAX measures powered the KPI cards, the profit margin, and the vs prior year and vs prior month comparisons. Bar charts, a donut chart and trend lines were arranged on a navigable report page to tell the story from headline numbers down to product level.
 

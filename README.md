@@ -528,12 +528,6 @@ I'm interested in connecting with professionals, recruiters, and organizations w
 
 ---
 
-### **AREAS OF INTEREST**
-
-`Data Analytics` `Financial Analytics` `Business Intelligence` `Business Analysis` `Power BI` `Microsoft Excel` `SQL` `ERP Systems` `Business Process Improvement`
-
----
-
 **Thank you for visiting my portfolio!**
 
 *Ayotomide Ezekiel Gbadamosi | Data Analyst*

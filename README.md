@@ -134,7 +134,7 @@ I built a Retail Sales Analysis dashboard in Power BI that brings sales, profit,
 
 ## Case Study 2 - Business Analysis Breakdown: Interactive Sales Performance Dashboard
 
-![image](PowerBI.JPG)
+![image](Excel.JPG)
 
 ## Business Analysis Breakdown Dashboard
 

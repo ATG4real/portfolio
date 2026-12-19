@@ -529,5 +529,3 @@ I'm interested in connecting with professionals, recruiters, and organizations w
 ---
 
 **Thank you for visiting my portfolio!**
-
-*Ayotomide Ezekiel Gbadamosi | Data Analyst*

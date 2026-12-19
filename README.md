@@ -514,6 +514,26 @@ Nearly three quarters of orders are delivered, and the customer base is concentr
 
 ---
 
+📬 LET'S CONNECT
+
+I'm open to opportunities where I can apply my skills in Data Analytics, Financial Analysis, Business Intelligence, and Business Process Improvement.
+
+I'm interested in connecting with professionals, recruiters, and organizations working with data, finance, technology, and business operations.
+
+Email: ayotomidegbadamosi@gmail.com
+
+Phone: +234 811 584 8109
+
+Location: Lagos, Nigeria
+
+LinkedIn: Connect with me on LinkedIn
+
+GitHub: Explore my GitHub repositories
+
+AREAS OF INTEREST
+
+Data Analytics Financial Analytics Business Intelligence Business Analysis Power BI Microsoft Excel SQL ERP Systems Business Process Improvement
+
 **Thank you for visiting my portfolio!**
 
 *Ayotomide Ezekiel Gbadamosi | Data Analyst*

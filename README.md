@@ -130,3 +130,83 @@ Assign the "Unknown" region records to a region so regional reporting is complet
 ## Business Impact Statement
 
 I built a Retail Sales Analysis dashboard in Power BI that brings sales, profit, quantity, regional, category and product performance for 2015 to 2018 into a single view. It showed $795,066 in sales growing 33.0% year over year, revealed that Technology delivers about 57% of profit while Furniture earns only a 4.7% margin, and highlighted a 6.6x gap between the busiest and quietest months. It gives leadership a clear, fast way to see where profit comes from and where to act first.
+
+
+## Case Study 2 - Business Analysis Breakdown: Interactive Sales Performance Dashboard
+
+![image](PowerBI.JPG)
+
+## Business Analysis Breakdown Dashboard
+
+## Tech Stack: Excel (PivotTables, PivotCharts, Slicers, Formulas, Dashboard Design).
+
+The sales data was cleaned and prepared first, then summarized with PivotTables. PivotCharts and KPI cards were arranged on a single page, and three slicers (Category, Region and Year) were connected to every chart and KPI card, so the whole dashboard updates together when a filter is clicked. The result is a clean, one-page report that a sales team can explore without needing to build anything new.
+
+## Business Problem
+
+The sales team needed one place to review business performance from 2015 to 2018 without waiting for a new report every time a question came up. They wanted to see the headline numbers, how sales moved through the year, and which categories and regions were doing the heavy lifting, and to be able to filter by year, region and category on their own.
+
+## Executive Summary
+
+Using Excel, I built an interactive Business Analysis Breakdown dashboard covering the 2015 to 2018 business period. It tracks $795,066 in sales, $104,313 in profit (a 13.1% margin), 2,290 orders and an average order value of $347.19.
+
+The analysis showed that Technology is the largest category, that East and West together bring in about 60% of sales, and that sales are strongly seasonal, peaking in November at $145,554 and bottoming out in February at $21,968.
+
+## Key Insights
+
+Headline Performance
+
+Total Sales: $795,066
+Total Profit: $104,313
+Profit Margin: 13.1%
+Total Orders: 2,290
+Average Order Value: $347.19
+
+The business keeps roughly 13 cents of profit from every dollar of sales. The four KPI cards give the team the full picture before they use the slicers to drill into a specific year, region or category.
+
+## Category Performance
+
+Technology: $325,984 (41% of sales)
+Furniture: $247,276 (31% of sales)
+Office Supplies: $221,806 (28% of sales)
+
+Technology is the clear leader. Selecting each category in the slicer also shows that Technology delivers $59,024 in profit at an 18.1% margin, while Furniture, the second-largest seller, earns only $11,527, a margin of just 4.7%. Office Supplies sells the least but earns about three times Furniture's profit ($33,762).
+
+## Regional Performance
+
+East: $247,521 (31% of sales)
+West: $226,207 (28% of sales)
+South: $168,459 (21% of sales)
+Central: $152,879 (19% of sales)
+
+East and West together generate about 60% of sales. Using the Region slicer, South turns out to have the best margin (16.7%), while East has the lowest (11.3%) despite leading on sales, which makes East the first place to look for savings.
+
+Monthly Trend
+
+Highest Sales Month: November ($145,554)
+Lowest Sales Month: February ($21,968)
+
+November sales are about 6.6 times February's, and 51% of all sales fall between September and December. A swing this large is worth planning stock, staffing and promotions around.
+
+Year over Year
+
+Using the Year slicer:
+
+2015: $176,525
+2016: $157,518
+2017: $197,862
+2018: $263,161
+
+Sales dipped about 11% in 2016, then grew two years in a row, with 2018 up 33% on 2017. Orders rose from 462 in 2015 to 791 in 2018, while the average order value slipped from $382 to $333, which means the growth is coming from more orders, not bigger ones.
+
+## Recommendations
+
+Protect and grow Technology, the category that drives the most sales and the strongest margin.
+Review pricing, discounting and costs in Furniture to lift its 4.7% margin.
+Investigate costs and discounting in the East region, where sales are highest but the margin is lowest.
+Plan stock and campaigns ahead of the September to December peak, and run promotions to lift the weak early months.
+Work on raising average order value through bundles and upsells, now that order volume is growing.
+
+## Business Impact Statement
+
+I built an interactive Business Analysis Breakdown dashboard in Excel that brings sales, profit, orders, category, regional and monthly performance for 2015 to 2018 onto one page, with slicers for Category, Region and Year. It showed $795,066 in sales growing 33% in 2018, revealed that Technology leads while Furniture earns only a 4.7% margin, and highlighted a 6.6x gap between the busiest and quietest months. It lets the sales team answer their own questions in seconds instead of waiting for a new report.

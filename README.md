@@ -207,7 +207,7 @@ Work on raising average order value through bundles and upsells, now that order 
 
 ## Case Study 3 - SQL Analysis of E-commerce Sales, Customers and Top Buyers
 
-![image](Excel.JPG)
+![image](q01.png)
 
 # SQL Top 5 Buyers query result
 

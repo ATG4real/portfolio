@@ -530,11 +530,13 @@ LinkedIn: Connect with me on LinkedIn
 
 GitHub: Explore my GitHub repositories
 
+---
+
 AREAS OF INTEREST
 
-Data Analytics Financial Analytics Business Intelligence Business Analysis Power BI Microsoft Excel SQL ERP Systems Business Process Improvement
+Data Analytics Financial Analytics Business Intelligence Business Analysis Power BI Microsoft Excel SQL ERP Systems Business Process Improvement.
+
+---
 
 **Thank you for visiting my portfolio!**
-
-*Ayotomide Ezekiel Gbadamosi | Data Analyst*
 
